@@ -1,0 +1,114 @@
+/* --- RESET ASAS --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1e272e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- BEKAS UTAMA GAME --- */
+#gameContainer {
+    position: relative;
+    width: 450px;
+    height: 720px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #00bcd4;
+}
+
+canvas {
+    display: block;
+    background-color: #00bcd4;
+}
+
+/* --- SKRIN GAME OVER / MENANG --- */
+#gameOverScreen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 25, 47, 0.88);
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+}
+
+.gameOverBox {
+    background: #2c3e50;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 85%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border: 2px solid #34495e;
+}
+
+.gameOverBox h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #2ed573;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.gameOverBox p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #dcdde1;
+    white-space: pre-line;
+}
+
+/* --- RUANGAN INPUT NAMA --- */
+.gameOverBox input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 2px solid #34495e;
+    font-size: 16px;
+    text-align: center;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.gameOverBox input:focus {
+    border-color: #2ed573;
+}
+
+/* --- BUTANG HANTAR --- */
+.gameOverBox button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2ed573;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.gameOverBox button:hover {
+    background-color: #26af5f;
+}
+
+.gameOverBox button:active {
+    transform: scale(0.98);
+}
